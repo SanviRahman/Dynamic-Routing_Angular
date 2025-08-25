@@ -1,0 +1,20 @@
+ul li {
+  display: inline-block;
+  padding: 10px;
+}
+
+ a {
+  text-decoration: none;
+  background-color:#357ABD;
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+  padding: 8px 15px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+a:hover {
+  background: #0b5096;
+}
+
